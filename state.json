@@ -8,6 +8,11 @@
     }
   },
   "alerts": {
+    "forecast:01d6e592fd4407d91ccc2eef363cdedd11057707": {
+      "attempted_at": "2026-12-02T04:22:52.627169Z",
+      "kind": "forecast24h",
+      "status": "pending"
+    },
     "forecast:6b249d1e96037f245f9f5b09d4f567af7f597fce": {
       "attempted_at": "2026-11-01T15:59:13.814984Z",
       "kind": "forecast24h",
