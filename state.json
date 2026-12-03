@@ -60,10 +60,18 @@
   },
   "last_sent_at": "2026-12-02T04:22:52.627169Z",
   "reset_events": {
-    "history_digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d",
+    "history_digest": "ac6a811ac64c752b12c524b2d7514b2b0c541944",
     "initialized_at": "2026-10-15T07:23:18.820885Z",
-    "last_checked_at": "2026-12-02T04:10:02.933000Z",
+    "last_checked_at": "2026-12-03T04:50:02.712000Z",
     "records": {
+      "reset:0d4acb2e8bba06d7ba2b63026d4d583c0476b00d": {
+        "first_seen_at": "2026-12-03T04:55:44.523971Z",
+        "precision": "approximate",
+        "reset_at": "2026-12-02T04:47:33.613000Z",
+        "source": "https://x.com/thsottiaux/status/2127647342405054646",
+        "source_key": "tibo-reset-2127647342405054646",
+        "status": "expired"
+      },
       "reset:1196d945f711a71d8c33526fc964cd57eab63c80": {
         "first_seen_at": "2026-10-15T07:23:18.820885Z",
         "precision": "announcement_fallback",
@@ -175,7 +183,7 @@
       }
     },
     "version": 1,
-    "watermark": "2026-10-28T06:35:40.653000Z"
+    "watermark": "2026-12-02T04:47:33.613000Z"
   },
   "version": 1
 }
