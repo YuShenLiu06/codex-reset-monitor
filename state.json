@@ -170,10 +170,12 @@
         "attempted_at": "2026-12-04T05:54:04.029409Z",
         "first_seen_at": "2026-12-04T05:54:04.029409Z",
         "precision": "approximate",
+        "receipt": "om_x100b7e1116cbeca0c4aef7ecd3e5911",
         "reset_at": "2026-12-03T07:39:38.765000Z",
+        "sent_at": "2026-12-04T05:54:04.029409Z",
         "source": "https://x.com/thsottiaux/status/2127987172976529572",
         "source_key": "usage-reset-8cada320-8a4d-4205-aa92-23b41ebffa31",
-        "status": "pending"
+        "status": "sent"
       },
       "reset:ccde69537aa124c5ccf1042be58be49e66dde929": {
         "attempted_at": "2026-10-25T16:11:16.713256Z",
