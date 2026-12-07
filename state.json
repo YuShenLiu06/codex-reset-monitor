@@ -69,7 +69,7 @@
   "reset_events": {
     "history_digest": "d0c58a371aeb8d6a881fa0a8a0885e427ee943dd",
     "initialized_at": "2026-10-15T07:23:18.820885Z",
-    "last_checked_at": "2026-12-07T02:20:25.848000Z",
+    "last_checked_at": "2026-12-07T13:10:44.642000Z",
     "records": {
       "reset:0d4acb2e8bba06d7ba2b63026d4d583c0476b00d": {
         "first_seen_at": "2026-12-03T04:55:44.523971Z",
