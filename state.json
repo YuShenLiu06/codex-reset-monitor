@@ -74,9 +74,9 @@
   },
   "last_sent_at": "2026-12-12T03:19:17.692047Z",
   "reset_events": {
-    "history_digest": "d0c58a371aeb8d6a881fa0a8a0885e427ee943dd",
+    "history_digest": "8bb4151708a28667b9fed456d38c58b30af0cc10",
     "initialized_at": "2026-10-15T07:23:18.820885Z",
-    "last_checked_at": "2026-12-12T02:42:29.862000Z",
+    "last_checked_at": "2026-12-12T18:42:34.577000Z",
     "records": {
       "reset:0d4acb2e8bba06d7ba2b63026d4d583c0476b00d": {
         "first_seen_at": "2026-12-03T04:55:44.523971Z",
@@ -184,6 +184,14 @@
         "source_key": "usage-reset-8cada320-8a4d-4205-aa92-23b41ebffa31",
         "status": "sent"
       },
+      "reset:c6532f5687552dc8d860244612369988fe599479": {
+        "first_seen_at": "2026-12-12T19:34:06.748028Z",
+        "precision": "approximate",
+        "reset_at": "2026-12-12T04:00:50.394000Z",
+        "source": "https://x.com/thsottiaux/status/2131494304573215049",
+        "source_key": "tibo-reset-2131494304573215049",
+        "status": "queued"
+      },
       "reset:ccde69537aa124c5ccf1042be58be49e66dde929": {
         "attempted_at": "2026-10-25T16:11:16.713256Z",
         "first_seen_at": "2026-10-25T16:11:16.713256Z",
@@ -208,7 +216,7 @@
       }
     },
     "version": 1,
-    "watermark": "2026-12-03T07:39:38.765000Z"
+    "watermark": "2026-12-12T04:00:50.394000Z"
   },
   "version": 1
 }
