@@ -188,10 +188,12 @@
         "attempted_at": "2026-12-12T19:34:06.748028Z",
         "first_seen_at": "2026-12-12T19:34:06.748028Z",
         "precision": "approximate",
+        "receipt": "om_x100b7eee5587e0a0df161320d2a9cf8",
         "reset_at": "2026-12-12T04:00:50.394000Z",
+        "sent_at": "2026-12-12T19:34:06.748028Z",
         "source": "https://x.com/thsottiaux/status/2131494304573215049",
         "source_key": "tibo-reset-2131494304573215049",
-        "status": "pending"
+        "status": "sent"
       },
       "reset:ccde69537aa124c5ccf1042be58be49e66dde929": {
         "attempted_at": "2026-10-25T16:11:16.713256Z",
