@@ -46,7 +46,9 @@
     "forecast:641840f4b349c882104729feebe20af16344cda0": {
       "attempted_at": "2026-12-29T18:46:45.979994Z",
       "kind": "forecast24h",
-      "status": "pending"
+      "receipt": "om_x100b7c744f6328a0c259b74869902e1",
+      "sent_at": "2026-12-29T18:46:45.979994Z",
+      "status": "sent"
     },
     "forecast:6b249d1e96037f245f9f5b09d4f567af7f597fce": {
       "attempted_at": "2026-11-01T15:59:13.814984Z",
@@ -98,7 +100,7 @@
       "status": "sent"
     }
   },
-  "last_sent_at": "2026-12-27T08:45:11.990060Z",
+  "last_sent_at": "2026-12-29T18:46:45.979994Z",
   "reset_events": {
     "history_digest": "9219d8903e9cc53498ab3ef4c1c19778a442bfc3",
     "initialized_at": "2026-10-15T07:23:18.820885Z",
