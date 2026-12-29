@@ -97,7 +97,7 @@
   "reset_events": {
     "history_digest": "9219d8903e9cc53498ab3ef4c1c19778a442bfc3",
     "initialized_at": "2026-10-15T07:23:18.820885Z",
-    "last_checked_at": "2026-12-29T10:27:53.210000Z",
+    "last_checked_at": "2026-12-29T18:34:08.888000Z",
     "records": {
       "reset:0d4acb2e8bba06d7ba2b63026d4d583c0476b00d": {
         "first_seen_at": "2026-12-03T04:55:44.523971Z",
