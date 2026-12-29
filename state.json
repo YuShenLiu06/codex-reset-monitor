@@ -271,12 +271,13 @@
         "status": "sent"
       },
       "reset:ffae588e1db30aeeef1cd70853a2caaf0b526263": {
+        "attempted_at": "2026-12-29T02:21:34.323092Z",
         "first_seen_at": "2026-12-29T02:21:34.323092Z",
         "precision": "approximate",
         "reset_at": "2026-12-28T23:32:36.790000Z",
         "source": "https://x.com/thsottiaux/status/2137685978311720999",
         "source_key": "tibo-reset-2137685978311720999",
-        "status": "queued"
+        "status": "pending"
       }
     },
     "version": 1,
