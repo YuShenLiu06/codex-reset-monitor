@@ -43,6 +43,11 @@
       "sent_at": "2026-12-27T08:45:11.990060Z",
       "status": "sent"
     },
+    "forecast:641840f4b349c882104729feebe20af16344cda0": {
+      "attempted_at": "2026-12-29T18:46:45.979994Z",
+      "kind": "forecast24h",
+      "status": "pending"
+    },
     "forecast:6b249d1e96037f245f9f5b09d4f567af7f597fce": {
       "attempted_at": "2026-11-01T15:59:13.814984Z",
       "kind": "forecast24h",
