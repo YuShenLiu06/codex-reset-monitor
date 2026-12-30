@@ -139,12 +139,13 @@
         "status": "baseline"
       },
       "reset:2b0e095e1338519a6c04735dc072eb3261407bee": {
+        "attempted_at": "2026-12-30T07:51:55.309179Z",
         "first_seen_at": "2026-12-30T07:51:55.309179Z",
         "precision": "approximate",
         "reset_at": "2026-12-30T01:50:42.371000Z",
         "source": "https://x.com/thsottiaux/status/2138086935554113935",
         "source_key": "usage-reset-f7829733-7c49-488f-a707-e73790b26ca5",
-        "status": "queued"
+        "status": "pending"
       },
       "reset:3543a48fd7279aa9f9e0933c6eccf33e6cbbe37a": {
         "first_seen_at": "2026-12-29T02:21:34.323092Z",
