@@ -296,12 +296,13 @@
         "status": "sent"
       },
       "reset:f4d15c6cda2df2e6a51048fe0fa5940c70d30d66": {
+        "attempted_at": "2027-01-01T08:10:14.437312Z",
         "first_seen_at": "2027-01-01T08:10:14.437312Z",
         "precision": "approximate",
         "reset_at": "2027-01-01T01:09:53.032000Z",
         "source": "https://x.com/thsottiaux/status/2138759663550452084",
         "source_key": "tibo-reset-2138488687654748540",
-        "status": "queued"
+        "status": "pending"
       },
       "reset:ffae588e1db30aeeef1cd70853a2caaf0b526263": {
         "attempted_at": "2026-12-29T02:21:34.323092Z",
